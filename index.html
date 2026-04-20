@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Diabetes Predictor</title>
+</head>
+<body>
+
+<h1>Diabetes Predictor</h1>
+
+<p>Enter a number for each feature:</p>
+
+<input id="feature1" placeholder="Feature 1"><br><br>
+<input id="feature2" placeholder="Feature 2"><br><br>
+<input id="feature3" placeholder="Feature 3"><br><br>
+<input id="feature4" placeholder="Feature 4"><br><br>
+<input id="feature5" placeholder="Feature 5"><br><br>
+
+<button onclick="predictValue()">Predict</button>
+
+<h2 id="result"></h2>
+
+<!-- ONNX Runtime -->
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web/dist/ort.min.js"></script>
+
+<!-- Your script -->
+<script src="script.js"></script>
+
+</body>
+</html>
